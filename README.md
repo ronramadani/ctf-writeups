@@ -2,11 +2,14 @@
 
 CTF writeups from HackTheBox, TryHackMe, and competitions.
 
-## Format
-Each writeup covers:
-1. Recon / enumeration
-2. Exploitation path
-3. Key takeaways
+## Index
 
-## Status
-Writeups published as boxes and challenges are completed.
+| Path | Platform | Notes |
+|------|----------|-------|
+| `hackthebox/meow.md` | HackTheBox | Starting Point — Telnet foothold |
+| `hackthebox/template.md` | HackTheBox | Blank writeup template |
+| `tryhackme/penguin-protocol.md` | TryHackMe | Fundamentals practice notes |
+
+## Format
+
+Each writeup covers recon, exploitation path, and takeaways.
